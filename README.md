@@ -36,11 +36,11 @@ Each edition uses artwork adapted to match its own art style (**Dream World**, *
 | `Scarlet & Violet/HD items SV + Mysterious Pokeballs (Android-UI 720p).mod` | Android-UI @720p | 824 | Pokéballs `48×48`, `5004` `24×24` |
 | `Scarlet & Violet/HD items SV + Mysterious Pokeballs (Android-UI 1080p).mod` | Android-UI @1080p | 824 | **Custom build** matching `DW 1080p` layout + native `160×160` SV sprites for `5004, 5016, 5017, 5057, 5155` |
 
-### 3. Switch — Sword & Shield (`v1.4`)
+### 3. Switch — Sword & Shield (`v1.4` / `v1.4.1`)
 | File | Variant | Sprites | Notes |
 |---|---|---:|---|
 | `Switch (Sword & Shield)/Switch items + Mysterious Pokeballs (Normal).mod` | Normal (`24×24`) | 794 | SwSh style without white outline + 11 Mysterious Pokéballs `24×24` |
-| `Switch (Sword & Shield)/Switch items + Mysterious Pokeballs (White outline).mod` | White outline (`24×24`) | 1,089 | SwSh style with `1px` white sticker outline + 11 Mysterious Pokéballs `24×24` |
+| `Switch (Sword & Shield)/Switch items + Mysterious Pokeballs (White outline).mod` | White outline (`24×24`) | 1,052 | SwSh `1px` white sticker outline + 11 Mysterious Pokéballs; removed 25 outdated microchip placeholders (`1506–1530`) & 12 outdated Zodiac tablets (`1433–1444`) |
 
 ---
 
@@ -69,13 +69,13 @@ Compared against the current PokeMMO item sprite list (excluding `?` placeholder
 | ID Range | DW (all) | SV (all) | SwSh Normal | SwSh White outline |
 |---|---|---|---|---|
 | `5000–5999` (580 base Gen 5 items) | **0 missing** | **0 missing** | 26 missing | **0 missing** |
-| `1000–1999` (294 custom/event/vanity items) | 259 missing | 259 missing | 273 missing | 54 missing |
+| `1000–1999` (294 custom/event/vanity items) | 259 missing | 259 missing | 273 missing | 86 missing |
 | `30000+` (63 custom/seasonal items) | 63 missing | 63 missing | 63 missing | 8 missing |
 | `8000–9999` (958 regional duplicates/mirrors) | 826 (825 in `1080p`) | 826 | 816 | 826 |
 | `1–348` (legacy GBA IDs) | not included | not included | not included | not included |
 
 - **`SwSh Normal` missing `5000–5999` (26)**: `5001, 5004, 5017, 5057, 5155, 5252, 5265, 5277, 5428, 5431, 5432, 5436, 5437, 5452, 5454, 5459, 5465, 5467, 5471, 5475, 5476, 5481, 5502, 5547, 5621, 5626`.
-- **`SwSh White outline` missing `1000–1999` (54)**: `1005–1010, 1105, 1179, 1199, 1270, 1322, 1329, 1335–1342, 1426, 1475, 1482–1483, 1488–1497, 1499, 1501, 1538–1539, 1542–1545, 1547, 1570, 1572–1573, 1579–1581, 1590, 1595, 1598, 1900, 1903` (+ `30056, 30080–30086`).
+- **`SwSh White outline` missing `1000–1999` (86)**: the 54 post-2023 items (`1005–1010, 1105, 1179, 1199, 1270, 1322, 1329, 1335–1342, 1426, 1475, 1482–1483, 1488–1497, 1499, 1501, 1538–1539, 1542–1545, 1547, 1570, 1572–1573, 1579–1581, 1590, 1595, 1598, 1900, 1903`), plus the 12 removed outdated Zodiac tablets (`1433–1444`) and 20 active IDs whose old 2023 pack had wrong microchip placeholders (`1506–1518, 1520–1526`) so PokeMMO displays the real current icons (+ `30056, 30080–30086`).
 - **Known notes from original forum threads**:
   - On **PC** packs, `5004.png` stays `24×24` to avoid the bag-tab display bug.
   - Custom menu/bag-tab icons do not darken properly when not hovered.
