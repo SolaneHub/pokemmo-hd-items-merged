@@ -1,6 +1,6 @@
 # PokeMMO HD Items + Mysterious Pokéballs (Merged)
 
-Complete collection of **12 merged mods** for **PokeMMO**, combining **Verdep**'s official packs (*HD Items v3.0* and *Switch items v1.3*), all **11 Mysterious Pokéballs** — including the 2 missing from **DerbyXc**'s *Mysterious Pokeballs 2.0* (`1599` LNY 2026 and `1904` Halloween 2026) — and all **15 HD Ocarinas** by **Hazzeer** (`1179–1189, 1195–1198`, resized to proper square dimensions to fix the hotbar scaling bug).
+Complete collection of **12 merged mods** for **PokeMMO**, combining **Verdep**'s official packs (*HD Items v3.0* and *Switch items v1.3*), all **14 Mysterious Pokéballs** — including **LNY 2026 (`1599`)**, **Halloween 2026 (`1904`)**, and **Xmas 2026 (`1917–1919`)** — and all **15 HD Ocarinas** by **Hazzeer** (`1179–1189, 1195–1198`, resized to proper square dimensions to fix the hotbar scaling bug).
 
 Each edition uses artwork adapted to match its own art style (**Dream World**, **Scarlet & Violet**, **Switch — Sword & Shield**) with smooth anti-aliased rings faithful to the vanilla game colors: **Gold/Yellow** for standard Mysterious Pokéballs (`1427–1430, 1485, 1498, 1904`) and **Green** for holiday/event Mysterious Pokéballs (`1592–1594, 1599`).
 
@@ -21,33 +21,33 @@ Each edition uses artwork adapted to match its own art style (**Dream World**, *
 
 ## Included Mods (12 `.mod` files)
 
-### 1. Dream World (`v3.2`)
+### 1. Dream World (`v3.3`)
 | File | Scale / Platform | Sprites | Notes |
 |---|---|---:|---|
-| `Dream World/HD items DW + Mysterious Pokeballs (PC-UI 1.0x).mod` | PC-UI @1.0x | 839 | Pokéballs `48×48`, Ocarinas `24×24`, `5004` `24×24`, includes `1106–1118` (`24×24`) |
-| `Dream World/HD items DW + Mysterious Pokeballs (PC-UI 1.5x).mod` | PC-UI @1.5x | 839 | Pokéballs `72×72`, Ocarinas `36×36`, `5004` `24×24`, includes `1106–1118` (`36×36`) |
-| `Dream World/HD items DW + Mysterious Pokeballs (PC-UI 2.0x).mod` | PC-UI @2.0x | 839 | Pokéballs `96×96`, Ocarinas `48×48`, `5004` `24×24` |
-| `Dream World/HD items DW + Mysterious Pokeballs (Android-UI 720p).mod` | Android-UI @720p | 839 | Pokéballs `48×48`, Ocarinas `48×48` |
-| `Dream World/HD items DW + Mysterious Pokeballs (Android-UI 1080p).mod` | Android-UI @1080p | 840 | Pokéballs `96×96`, Ocarinas `96×96`, includes `9457.png` and `9504.png` |
+| `Dream World/HD items DW + Mysterious Pokeballs (PC-UI 1.0x).mod` | PC-UI @1.0x | 842 | Pokéballs `48×48`, Ocarinas `24×24`, `5004` `24×24`, includes `1106–1118` (`24×24`) |
+| `Dream World/HD items DW + Mysterious Pokeballs (PC-UI 1.5x).mod` | PC-UI @1.5x | 842 | Pokéballs `72×72`, Ocarinas `36×36`, `5004` `24×24`, includes `1106–1118` (`36×36`) |
+| `Dream World/HD items DW + Mysterious Pokeballs (PC-UI 2.0x).mod` | PC-UI @2.0x | 842 | Pokéballs `96×96`, Ocarinas `48×48`, `5004` `24×24` |
+| `Dream World/HD items DW + Mysterious Pokeballs (Android-UI 720p).mod` | Android-UI @720p | 842 | Pokéballs `48×48`, Ocarinas `48×48` |
+| `Dream World/HD items DW + Mysterious Pokeballs (Android-UI 1080p).mod` | Android-UI @1080p | 843 | Pokéballs `96×96`, Ocarinas `96×96`, includes `9457.png` and `9504.png` |
 
-### 2. Scarlet & Violet (`v3.2`)
+### 2. Scarlet & Violet (`v3.3`)
 | File | Scale / Platform | Sprites | Notes |
 |---|---|---:|---|
-| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (PC-UI 1.0x).mod` | PC-UI @1.0x | 839 | Pokéballs `48×48`, Ocarinas `24×24`, `5004` `24×24`, includes `1106–1118` (`24×24`) |
-| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (PC-UI 1.5x).mod` | PC-UI @1.5x | 839 | **Custom build** derived from `SV PC-UI 2.0x` (Pokéballs `72×72`, Ocarinas `36×36` + `5016` SV) |
-| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (PC-UI 2.0x).mod` | PC-UI @2.0x | 839 | Pokéballs `96×96`, Ocarinas `48×48`, `5016` Cherish Ball upgraded to `96×96` SV |
-| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (Android-UI 720p).mod` | Android-UI @720p | 839 | Pokéballs `48×48`, Ocarinas `48×48`, `5004` `24×24` |
-| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (Android-UI 1080p).mod` | Android-UI @1080p | 839 | **Custom build** matching `DW 1080p` layout + native `160×160` SV key icons + Ocarinas `96×96` |
+| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (PC-UI 1.0x).mod` | PC-UI @1.0x | 842 | Pokéballs `48×48`, Ocarinas `24×24`, `5004` `24×24`, includes `1106–1118` (`24×24`) |
+| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (PC-UI 1.5x).mod` | PC-UI @1.5x | 842 | **Custom build** derived from `SV PC-UI 2.0x` (Pokéballs `72×72`, Ocarinas `36×36` + `5016` SV) |
+| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (PC-UI 2.0x).mod` | PC-UI @2.0x | 842 | Pokéballs `96×96`, Ocarinas `48×48`, `5016` Cherish Ball upgraded to `96×96` SV |
+| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (Android-UI 720p).mod` | Android-UI @720p | 842 | Pokéballs `48×48`, Ocarinas `48×48`, `5004` `24×24` |
+| `Scarlet & Violet/HD items SV + Mysterious Pokeballs (Android-UI 1080p).mod` | Android-UI @1080p | 842 | **Custom build** matching `DW 1080p` layout + native `160×160` SV key icons + Ocarinas `96×96` |
 
-### 3. Switch — Sword & Shield (`v1.5` / `v1.5.1`)
+### 3. Switch — Sword & Shield (`v1.6` / `v1.6.1`)
 | File | Variant | Sprites | Notes |
 |---|---|---:|---|
-| `Switch (Sword & Shield)/Switch items + Mysterious Pokeballs (Normal).mod` | Normal (`24×24`) | 809 | SwSh style without white outline + 11 Mysterious Pokéballs + 15 HD Ocarinas |
-| `Switch (Sword & Shield)/Switch items + Mysterious Pokeballs (White outline).mod` | White outline (`24×24`) | 1,053 | SwSh `1px` white sticker outline + 11 Mysterious Pokéballs + 15 HD Ocarinas (incl. missing `1179`); removed 25 outdated microchip placeholders (`1506–1530`) & 12 outdated Zodiac tablets (`1433–1444`) |
+| `Switch (Sword & Shield)/Switch items + Mysterious Pokeballs (Normal).mod` | Normal (`24×24`) | 812 | SwSh style without white outline + 14 Mysterious Pokéballs + 15 HD Ocarinas |
+| `Switch (Sword & Shield)/Switch items + Mysterious Pokeballs (White outline).mod` | White outline (`24×24`) | 1,056 | SwSh `1px` white sticker outline + 14 Mysterious Pokéballs + 15 HD Ocarinas (incl. missing `1179`); removed 25 outdated microchip placeholders (`1506–1530`) & 12 outdated Zodiac tablets (`1433–1444`) |
 
 ---
 
-## Included Mysterious Pokéballs (11/11)
+## Included Mysterious Pokéballs (14/14)
 
 | Item ID | Type | Ring Color |
 |---|---|---|
@@ -57,11 +57,14 @@ Each edition uses artwork adapted to match its own art style (**Dream World**, *
 | `1430` | Mysterious Premier Ball | Gold/Yellow |
 | `1485` | Mysterious Cherish Ball | Gold/Yellow |
 | `1498` | Mysterious Dusk Ball | Gold/Yellow |
-| `1592` | Holiday Mysterious Poké Ball | Green |
-| `1593` | Holiday Mysterious Great Ball | Green |
-| `1594` | Holiday Mysterious Ultra Ball | Green |
+| `1592` | Holiday Mysterious Poké Ball (2025) | Green |
+| `1593` | Holiday Mysterious Great Ball (2025) | Green |
+| `1594` | Holiday Mysterious Ultra Ball (2025) | Green |
 | `1599` | LNY 2026 Mysterious Cherish Ball | Green |
 | `1904` | Halloween 2026 Mysterious Dusk Ball | Gold/Yellow |
+| `1917` | Xmas 2026 Mysterious Poké Ball | Green |
+| `1918` | Xmas 2026 Mysterious Great Ball | Green |
+| `1919` | Xmas 2026 Mysterious Ultra Ball *(provisional ID matching 2025 pattern)* | Green |
 
 ---
 
